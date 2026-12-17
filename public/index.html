@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>taskboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><header><button class="logo" data-do="home">◉ taskboard</button><button class="ghost" data-do="logout" id="logout">Log out</button></header>
+<main id="view"></main><nav id="dock"><button data-do="home">Boards</button><button data-do="board">Board</button><button data-do="new" class="plus" aria-label="New task">+</button><button data-do="week">Week</button><button data-do="people">People</button></nav>
+<dialog id="modal"></dialog><p id="toast" role="status"></p><script src="api.js"></script><script src="app.js"></script></body></html>
