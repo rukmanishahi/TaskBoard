@@ -2,13 +2,6 @@
 
 A Kanban task manager built with HTML, CSS, JavaScript, Express and SQLite.
 
-## Setup
-
-1. Install Node.js 20 or 22.
-2. Run `npm install`
-3. Copy `.env.example` to `.env` and set `JWT_SECRET`
-4. Run `npm start` and open http://localhost:3000
-
 ## Sample logins
 
 1. rc@example.com with password `password123` (board owner)
