@@ -1,6 +1,13 @@
 # TaskBoard
 
-A Kanban task manager built with HTML, CSS, JavaScript, Express and SQLite.
+A Kanban task manager built with HTML, CSS, JavaScript, Express and PostgreSQL (Neon).
+
+## Setup
+
+1. Install Node.js 20 or 22.
+2. Run `npm install`
+3. Copy `.env.example` to `.env` and set `DATABASE_URL` and `JWT_SECRET`
+4. Run `npm start` and open http://localhost:3000
 
 ## Sample logins
 
@@ -37,3 +44,7 @@ erDiagram
   tasks ||..o{ comments : has
   users ||..o{ comments : writes
 ```
+
+## Deploy on Vercel
+
+Add `DATABASE_URL` and `JWT_SECRET` as environment variables, then redeploy.
